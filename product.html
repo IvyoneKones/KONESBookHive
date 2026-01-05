@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KONES BookHive-Our Books</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="glass-card">
+        <nav>
+            <div class="logo"><span class="logo-dot"></span><span class="logo-text">KONESBook-hive</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html" style="color:#ff7b00">Reads</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+            <div class="cart-container">🛒<span id="cart-count">0</span></div>
+        </nav>
+
+
+        <section class="products-section">
+            <div class="products-grid">
+                <div class="book-card">
+                    <img src="images/verity2.jpg" alt="Book">
+                    <h3>Verity</h3>
+                    <p class="description">A struggling writer uncovers disturbing secrets
+                        while completing a bestselling author's unfinished novel.</p>
+                    <span class="price">Ksh 2,300.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/bengifted.jpg" alt="Book">
+                    <h3>Gifted Hands</h3>
+                    <p class="description">A true story on how perseverance leads to extraordinary success.</p>
+                    <span class="price">Ksh 1,499.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/kingwrath.jpg" alt="Book">
+                    <h3>King of wrath</h3>
+                    <p class="description">A steamy romance about power and unexpected love </p>
+                    <span class="price">Ksh 1,699.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/kidsbedtime.jpg" alt="Book">
+                    <h3>Kids Bedtime stories</h3>
+                    <p class="description">Short,simple tales to help kids relax and fall asleep.</p>
+                    <span class="price">Ksh 1,000.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/twisted%20hate.jpg" alt="Book">
+                    <h3>Twisted Hate</h3>
+                    <p class="description">A dark romance about obsession and forbidden love.</p>
+                    <span class="price">Ksh 3,999.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/atomic.jpg" alt="Book">
+                    <h3>Atomic Habits</h3>
+                    <p class="description">A guide on building small habits that lead to big personal and professional
+                        changes.</p>
+                    <span class="price">Ksh 2,100.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/endswus2.jpg" alt="Book">
+                    <h3>It Ends With Us</h3>
+                    <p class="description">A contemporary romance about love,resilience and breaking the
+                        cycle of abuse.</p>
+                    <span class="price">Ksh 1,800.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/harrypotter.jpg" alt="Book">
+                    <h3>Harry Porter</h3>
+                    <p class="description">A magical adventure of secrets and courage.</p>
+                    <span class="price">Ksh 2,699.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                 <div class="book-card">
+                    <img src="images/greatgatsby.jpg" alt="Book">
+                    <h3>The Great Gatsby</h3>
+                    <p class="description">A classic about love,wealth and the pursuit of the american dream.</p>
+                    <span class="price">Ksh 1,200.00</span>
+                    <button class="buy-btn">Add to cart</button>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <script>
+        let count = 0;
+        document.querySelectorAll('.buy-btn').forEach(btn => {
+            btn.onclick = () => {
+                count++;
+                document.getElementById('cart-count').innerText = count;
+                btn.innerText = "Added!";
+                setTimeout(() => btn.innerText = "Buy Now", 1000);
+            }
+        });
+    </script>
+
+</body>
+</html>

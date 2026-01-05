@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KONES bookhive-Online Library</title>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background-wrapper">
+    <main class="glass-card">
+        <nav>
+            <div class="logo">
+                <span class="logo-icon">KB</span>
+                <span class="logo-text">KONES Book-hive</span>
+</div>
+            <ul class="nav-links">
+                 <li><a href="index.html" style="color:#ff7b00">Home</a></li>
+                <li><a href="product.html">Reads</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+            </nav>
+
+
+         <section class="hero">
+                <div class="hero-content">
+                     <h2 id="dynamic-greeting" style="font-family: 'Times New Roman', serif;
+                     color:black; font-style:bold; font-size: 1.8rem; margin-bottom: 10px;"></h2>
+                    <h1>Online Library</h1>
+                    <p>Where imagination meets reality-discover your next favourite book at Kones'
+                        book-haven today.</p>
+
+                    <div class="search-container">
+
+                            <input type="text" placeholder="Find your book here...">
+
+                        <button>Search Book</button>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/book2.jpg" alt="3D Books Illustration">
+                </div>
+            </section>
+
+        </main>
+    </div>
+         <script>
+              function setGreeting() {
+        const greetingElement = document.getElementById('dynamic-greeting');
+
+        // THIS IS THE DATE CODE:
+        // 'new Date()' gets the current date and time.
+        // '.getHours()' extracts just the hour (0 to 23).
+        const hour = new Date().getHours();
+
+        let greeting;
+
+        // The script then checks that 'hour' against these numbers:
+        if (hour < 12) {
+            greeting = "Good Morning! ☕☀️";
+        } else if (hour < 18) {
+            greeting = "Good Afternoon! 📖🌤️";
+        } else {
+            greeting = "Good Evening! 🌙✨";
+        }
+
+        if(greetingElement) {
+            greetingElement.innerText = greeting;
+        }
+    }
+
+    window.onload = setGreeting;
+</script>
+
+
+</body>
+</html>
